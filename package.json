@@ -1,0 +1,17 @@
+{
+  "name": "godcheat-bot",
+  "version": "1.0.0",
+  "description": "GodCheat TradingView → Bitunix auto-trader with copy trading",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}
